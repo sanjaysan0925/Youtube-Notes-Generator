@@ -1,0 +1,8 @@
+{
+  "name": "NoteGenius AI - YouTube to Study Notes",
+  "description": "A high-performance AI-powered tool that converts YouTube videos into structured study notes, summaries, and key takeaways using Gemini 3. Featuring a futuristic Android 12+ inspired interface with Glassmorphism and dark mode support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
